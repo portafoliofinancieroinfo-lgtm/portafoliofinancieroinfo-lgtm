@@ -54,21 +54,21 @@ También diseñé desde cero el esquema de auditoría interna de una empresa por
 
 | Proyecto | De qué se trata |
 |---|---|
-| **[Portafolio Contable](https://github.com/portafoliofinancieroinfo-lgtm/Portafolio-Contable)** | Servicios contables respaldados por casos reales: puesta al día, conciliaciones, tributario, auditoría e ISO 9001. |
+| **[Portafolio Contable](https://github.com/portafoliofinancieroinfo-lgtm/contable-portafolio)** | Servicios contables respaldados por casos reales: puesta al día, conciliaciones, tributario, auditoría e ISO 9001. |
 
 ### 🧪 QA y testing &nbsp; <a href="https://github.com/search?q=user%3Aportafoliofinancieroinfo-lgtm+topic%3Aqa&type=repositories"><img src="https://img.shields.io/badge/topic-qa-203a43?style=flat-square" alt="topic: qa"/></a>
 
 | Proyecto | De qué se trata |
 |---|---|
-| **[Portafolio QA](https://github.com/portafoliofinancieroinfo-lgtm/Portafolio-QA)** | Pruebas a tres APIs públicas: 52 casos de prueba y 28 bugs documentados, con suites automatizadas en Python y pytest. |
-| **[Bootcamp QA](https://github.com/portafoliofinancieroinfo-lgtm/Bootcamp-QA)** | Prácticas de QA: automatización web con Selenium y Page Object Model, y pruebas de API con pytest. |
+| **[Portafolio QA](https://github.com/portafoliofinancieroinfo-lgtm/qa-portafolio)** | Pruebas a tres APIs públicas: 52 casos de prueba y 28 bugs documentados, con suites automatizadas en Python y pytest. |
+| **[Bootcamp QA](https://github.com/portafoliofinancieroinfo-lgtm/qa-bootcamp)** | Prácticas de QA: automatización web con Selenium y Page Object Model, y pruebas de API con pytest. |
 
 ### 🤖 IA y automatización &nbsp; <a href="https://github.com/search?q=user%3Aportafoliofinancieroinfo-lgtm+topic%3Atools&type=repositories"><img src="https://img.shields.io/badge/topic-tools-2c5364?style=flat-square" alt="topic: tools"/></a>
 
 | Proyecto | De qué se trata |
 |---|---|
-| **[Work Finder](https://github.com/portafoliofinancieroinfo-lgtm/Work_Finder)** | CRM local de postulaciones de empleo en Python y SQLite operado con Claude Code: puntaje por criterios, borradores, seguimientos y autorización registrada. |
-| **[Skills & Rules](https://github.com/portafoliofinancieroinfo-lgtm/skills-and-rules)** | Colección portable de skills y reglas para agentes de IA (Antigravity / Gemini, Claude Code, Codex y Cursor): prototipos comentables y enrutamiento multi-modelo. |
+| **[Work Finder](https://github.com/portafoliofinancieroinfo-lgtm/work-finder)** | CRM local de postulaciones de empleo en Python y SQLite operado con Claude Code: puntaje por criterios, borradores, seguimientos y autorización registrada. |
+| **[IA Skills](https://github.com/portafoliofinancieroinfo-lgtm/ia-skills)** | Colección portable de skills y reglas para agentes de IA (Antigravity / Gemini, Claude Code, Codex y Cursor): prototipos comentables y enrutamiento multi-modelo. |
 
 ## 🛠️ Herramientas
 
