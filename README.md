@@ -63,7 +63,7 @@ También diseñé desde cero el esquema de auditoría interna de una empresa por
 | **[Portafolio QA](https://github.com/portafoliofinancieroinfo-lgtm/Portafolio-QA)** | Pruebas a tres APIs públicas: 52 casos de prueba y 28 bugs documentados, con suites automatizadas en Python y pytest. |
 | **[Bootcamp QA](https://github.com/portafoliofinancieroinfo-lgtm/Bootcamp-QA)** | Prácticas de QA: automatización web con Selenium y Page Object Model, y pruebas de API con pytest. |
 
-### 🤖 IA y automatización
+### 🤖 IA y automatización &nbsp; <a href="https://github.com/search?q=user%3Aportafoliofinancieroinfo-lgtm+topic%3Atools&type=repositories"><img src="https://img.shields.io/badge/topic-tools-2c5364?style=flat-square" alt="topic: tools"/></a>
 
 | Proyecto | De qué se trata |
 |---|---|
