@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=Brian%20David%20Calero%20Torres&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Contador%20P%C3%BAblico%20%C2%B7%20QA%20Tester%20%C2%B7%20Colombia&descAlignY=58&descSize=18" width="100%" alt="Brian David Calero Torres — Contador Público · QA Tester · Colombia"/>
+<img src="assets/banner.svg" width="100%" alt="Brian David Calero Torres — Contador Público · QA Tester · Colombia"/>
 
 <a href="https://github.com/portafoliofinancieroinfo-lgtm">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2C9F8F&center=true&vCenter=true&width=640&lines=Valido+sistemas+financieros+con+criterio+contable;No+me+quedo+en+el+error%3A+busco+el+riesgo+detr%C3%A1s;52+casos+de+prueba+%C2%B7+28+bugs+documentados;Evit%C3%A9+un+sobrepago+de+~%24300+millones" alt="Valido sistemas financieros con criterio contable"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FF3D8B&center=true&vCenter=true&width=640&lines=Valido+sistemas+financieros+con+criterio+contable;No+me+quedo+en+el+error%3A+busco+el+riesgo+detr%C3%A1s;52+casos+de+prueba+%C2%B7+28+bugs+documentados;Evit%C3%A9+un+sobrepago+de+~%24300+millones" alt="Valido sistemas financieros con criterio contable"/>
 </a>
 
 <br/>
 
 <a href="https://www.linkedin.com/in/davidcalero-qa-publicaccountant"><img src="https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:portafolio.financiero.info@gmail.com"><img src="https://img.shields.io/badge/Email-Escr%C3%ADbeme-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<img src="https://img.shields.io/badge/Ubicaci%C3%B3n-Colombia-2C9F8F?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Colombia"/>
+<img src="https://img.shields.io/badge/Ubicaci%C3%B3n-Colombia-22E3F0?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Colombia"/>
 
 </div>
 
@@ -124,6 +124,5 @@ También diseñé desde cero el esquema de auditoría interna de una empresa por
 <a href="https://www.linkedin.com/in/davidcalero-qa-publicaccountant"><img src="https://img.shields.io/badge/LinkedIn-davidcalero--qa--publicaccountant-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:portafolio.financiero.info@gmail.com"><img src="https://img.shields.io/badge/portafolio.financiero.info@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" alt=""/>
 
 </div>
