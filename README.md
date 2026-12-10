@@ -61,7 +61,6 @@ También diseñé desde cero el esquema de auditoría interna de una empresa por
 | Proyecto | De qué se trata |
 |---|---|
 | **Sanjo** | Software contable en la nube: web, app contable, integración con Siigo Nube y lanzador local. Go + React. *(repositorio privado)* |
-| **[Map Editor](https://github.com/portafoliofinancieroinfo-lgtm/Map_editor)** | Catálogo visual local de los objetos de interfaz de una app: se instala en cualquier proyecto y funciona sin IA. |
 | **[Map Coding](https://github.com/portafoliofinancieroinfo-lgtm/Map_Coding)** | Familia Maps: estudio local de documentación viva, cartografía Front-API-Back-SQL, inspector visual en vivo y auditoría de UI. |
 | **[Map Marketing](https://github.com/portafoliofinancieroinfo-lgtm/Map_Marketing)** | Familia Maps: estudio local de diseño, Brand Kits, Media Lab y publicación multi-canal. |
 | **[Map Chat](https://github.com/portafoliofinancieroinfo-lgtm/Map_Chat)** | Familia Maps: chat web local multi-CLI (Claude Code y Antigravity) con skills, tareas en vivo y MCP. |
