@@ -50,23 +50,23 @@ También diseñé desde cero el esquema de auditoría interna de una empresa por
 
 ## 🗂️ Proyectos
 
-### 📊 Contabilidad &nbsp; <a href="https://github.com/search?q=user%3Aportafoliofinancieroinfo-lgtm+topic%3Acontable&type=repositories"><img src="https://img.shields.io/badge/topic-contable-0f2027?style=flat-square" alt="topic: contable"/></a>
+### 📄 Hoja de vida: contabilidad y QA
 
 | Proyecto | De qué se trata |
 |---|---|
 | **[Portafolio Contable](https://github.com/portafoliofinancieroinfo-lgtm/contable-portafolio)** | Servicios contables respaldados por casos reales: puesta al día, conciliaciones, tributario, auditoría e ISO 9001. |
-
-### 🧪 QA y testing &nbsp; <a href="https://github.com/search?q=user%3Aportafoliofinancieroinfo-lgtm+topic%3Aqa&type=repositories"><img src="https://img.shields.io/badge/topic-qa-203a43?style=flat-square" alt="topic: qa"/></a>
-
-| Proyecto | De qué se trata |
-|---|---|
 | **[Portafolio QA](https://github.com/portafoliofinancieroinfo-lgtm/qa-portafolio)** | Pruebas a tres APIs públicas: 52 casos de prueba y 28 bugs documentados, con suites automatizadas en Python y pytest. |
 | **[Bootcamp QA](https://github.com/portafoliofinancieroinfo-lgtm/qa-bootcamp)** | Prácticas de QA: automatización web con Selenium y Page Object Model, y pruebas de API con pytest. |
 
-### 🤖 IA y automatización &nbsp; <a href="https://github.com/search?q=user%3Aportafoliofinancieroinfo-lgtm+topic%3Atools&type=repositories"><img src="https://img.shields.io/badge/topic-tools-2c5364?style=flat-square" alt="topic: tools"/></a>
+### 💻 Proyectos creados con código
 
 | Proyecto | De qué se trata |
 |---|---|
+| **Sanjo** | Software contable en la nube: web, app contable, integración con Siigo Nube y lanzador local. Go + React. *(repositorio privado)* |
+| **[Map Editor](https://github.com/portafoliofinancieroinfo-lgtm/Map_editor)** | Catálogo visual local de los objetos de interfaz de una app: se instala en cualquier proyecto y funciona sin IA. |
+| **[Map Coding](https://github.com/portafoliofinancieroinfo-lgtm/Map_Coding)** | Familia Maps: estudio local de documentación viva, cartografía Front-API-Back-SQL, inspector visual en vivo y auditoría de UI. |
+| **[Map Marketing](https://github.com/portafoliofinancieroinfo-lgtm/Map_Marketing)** | Familia Maps: estudio local de diseño, Brand Kits, Media Lab y publicación multi-canal. |
+| **[Map Chat](https://github.com/portafoliofinancieroinfo-lgtm/Map_Chat)** | Familia Maps: chat web local multi-CLI (Claude Code y Antigravity) con skills, tareas en vivo y MCP. |
 | **[Work Finder](https://github.com/portafoliofinancieroinfo-lgtm/work-finder)** | CRM local de postulaciones de empleo en Python y SQLite operado con Claude Code: puntaje por criterios, borradores, seguimientos y autorización registrada. |
 | **[IA Skills](https://github.com/portafoliofinancieroinfo-lgtm/ia-skills)** | Colección portable de skills y reglas para agentes de IA (Antigravity / Gemini, Claude Code, Codex y Cursor): prototipos comentables y enrutamiento multi-modelo. |
 
