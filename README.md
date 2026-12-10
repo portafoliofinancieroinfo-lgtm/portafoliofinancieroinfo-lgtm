@@ -50,13 +50,11 @@ También diseñé desde cero el esquema de auditoría interna de una empresa por
 
 ## 🗂️ Proyectos
 
-### 📄 Hoja de vida: contabilidad y QA
+### 📄 Contabilidad y QA
 
 | Proyecto | De qué se trata |
 |---|---|
-| **[Portafolio Contable](https://github.com/portafoliofinancieroinfo-lgtm/contable-portafolio)** | Servicios contables respaldados por casos reales: puesta al día, conciliaciones, tributario, auditoría e ISO 9001. |
-| **[Portafolio QA](https://github.com/portafoliofinancieroinfo-lgtm/qa-portafolio)** | Pruebas a tres APIs públicas: 52 casos de prueba y 28 bugs documentados, con suites automatizadas en Python y pytest. |
-| **[Bootcamp QA](https://github.com/portafoliofinancieroinfo-lgtm/qa-bootcamp)** | Prácticas de QA: automatización web con Selenium y Page Object Model, y pruebas de API con pytest. |
+| **[assert-balance](https://github.com/portafoliofinancieroinfo-lgtm/assert-balance)** | `assert débitos == créditos`: contabilidad y QA en un solo repo. Servicios contables con casos reales, 52 casos de prueba y 28 bugs en tres APIs públicas, y prácticas de Selenium, POM y pytest. |
 
 ### 💻 Proyectos creados con código
 
