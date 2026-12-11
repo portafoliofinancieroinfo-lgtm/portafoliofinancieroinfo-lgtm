@@ -8,7 +8,7 @@
 
 <a href="https://www.linkedin.com/in/davidcalero-qa-publicaccountant"><img src="https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:portafolio.financiero.info@gmail.com"><img src="https://img.shields.io/badge/Email-Escr%C3%ADbeme-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<img src="https://img.shields.io/badge/Ubicaci%C3%B3n-Colombia-22E3F0?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Colombia"/>
+<img src="https://img.shields.io/badge/Ubicaci%C3%B3n-Colombia-475569?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Colombia"/>
 
 </div>
 
