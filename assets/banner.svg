@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Brian David Calero Torres — QA Tester · Automatizaciones y IA · Colombia">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1e293b"/></linearGradient></defs>
-<rect width="1200" height="260" fill="url(#bg)"/>
-<rect x="60" y="78" width="4" height="104" fill="#38bdf8"/>
-<text x="84" y="124" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#f8fafc">Brian David Calero Torres</text>
-<text x="84" y="168" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#94a3b8" letter-spacing="1">QA Tester · Automatizaciones y IA · Colombia</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Brian David Calero Torres — QA Tester · Automatizaciones y IA · Colombia">
+<rect width="1200" height="220" fill="#f1f5f9"/>
+<rect width="1200" height="6" fill="#0f172a"/>
+<text x="600" y="108" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#0f172a">Brian David Calero Torres</text>
+<rect x="540" y="130" width="120" height="3" fill="#2563eb"/>
+<text x="600" y="168" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#475569" letter-spacing="1">QA Tester · Automatizaciones y IA · Colombia</text>
 </svg>
