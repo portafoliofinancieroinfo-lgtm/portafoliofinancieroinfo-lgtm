@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Brian David Calero Torres — QA Tester · Desarrollo con IA · Colombia"/>
+<img src="assets/banner.svg" width="100%" alt="Brian David Calero Torres — QA Tester · Automatizaciones y IA · Colombia"/>
 
-<a href="https://github.com/portafoliofinancieroinfo-lgtm">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FF3D8B&center=true&vCenter=true&width=640&lines=QA+Tester+y+desarrollador+con+IA;Pruebas+de+API+con+Python+y+pytest;52+casos+de+prueba+%C2%B7+28+bugs+documentados;Software+local+con+Go%2C+React+y+agentes+de+IA" alt="QA Tester y desarrollador con IA"/>
-</a>
+<p><b>Pruebas de API, automatización con Python y agentes de IA</b></p>
 
 <br/>
 
@@ -18,7 +16,7 @@
 
 ## 👋 Sobre mí
 
-Soy **QA Tester** y construyo software con ayuda de agentes de IA. No me quedo en
+Soy **QA Tester** y construyo automatizaciones y herramientas con agentes de IA. No me quedo en
 encontrar el error: busco el riesgo que hay detrás. Pruebo APIs y aplicaciones web,
 automatizo con Python y construyo herramientas propias.
 
@@ -27,12 +25,17 @@ automatizo con Python y construyo herramientas propias.
 | Proyecto | De qué se trata |
 |---|---|
 | **[assert-balance](https://github.com/portafoliofinancieroinfo-lgtm/assert-balance)** | QA: 52 casos de prueba y 28 bugs en tres APIs públicas, más prácticas de Selenium, Page Object Model y pytest. |
-| **[Sanjo](https://sanjo.pro)** | SaaS en la nube con web y app propias, integraciones con terceros y front compartido. Go + React. Está en línea en [sanjo.pro](https://sanjo.pro); el código es privado. |
 | **[Map Coding](https://github.com/portafoliofinancieroinfo-lgtm/Map_Coding)** | Familia Maps: estudio local de documentación viva, cartografía Front-API-Back-SQL, inspector visual en vivo y auditoría de UI. |
 | **[Map Marketing](https://github.com/portafoliofinancieroinfo-lgtm/Map_Marketing)** | Familia Maps: estudio local de diseño, Brand Kits, Media Lab y publicación multi-canal. |
 | **[Map Chat](https://github.com/portafoliofinancieroinfo-lgtm/Map_Chat)** | Familia Maps: chat web local multi-CLI (Claude Code y Antigravity) con skills, tareas en vivo y MCP. |
 | **[Work Finder](https://github.com/portafoliofinancieroinfo-lgtm/work-finder)** | CRM local en Python y SQLite operado con Claude Code: puntaje por criterios, borradores, seguimientos y autorización registrada. |
 | **[IA Skills](https://github.com/portafoliofinancieroinfo-lgtm/ia-skills)** | Colección portable de skills y reglas para agentes de IA (Antigravity / Gemini, Claude Code, Codex y Cursor). |
+
+## 🌐 Sitio web
+
+<a href="https://sanjo.pro"><img src="assets/sanjo.png" width="100%" alt="Sanjo, SaaS en la nube"/></a>
+
+**[Sanjo](https://sanjo.pro)** es un SaaS en la nube con web y app propias, integraciones con terceros y front compartido. Go + React. En línea en [sanjo.pro](https://sanjo.pro); el código es privado.
 
 ## 🛠️ Herramientas
 
