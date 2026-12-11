@@ -22,23 +22,6 @@ Soy **QA Tester** y construyo software con ayuda de agentes de IA. No me quedo e
 encontrar el error: busco el riesgo que hay detrás. Pruebo APIs y aplicaciones web,
 automatizo con Python y construyo herramientas propias.
 
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <h3>52</h3>
-      <sub>Casos de prueba diseñados contra tres APIs públicas</sub>
-    </td>
-    <td align="center" width="33%">
-      <h3>28</h3>
-      <sub>Bugs documentados con evidencia y severidad</sub>
-    </td>
-    <td align="center" width="33%">
-      <h3>6</h3>
-      <sub>Proyectos propios con código, pruebas y documentación</sub>
-    </td>
-  </tr>
-</table>
-
 ## 🗂️ Proyectos
 
 | Proyecto | De qué se trata |
