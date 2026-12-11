@@ -24,7 +24,7 @@ automatizo con Python y construyo herramientas propias.
 
 | Proyecto | De qué se trata |
 |---|---|
-| **[assert-balance](https://github.com/portafoliofinancieroinfo-lgtm/assert-balance)** | QA: 52 casos de prueba y 28 bugs en tres APIs públicas, más prácticas de Selenium, Page Object Model y pytest. |
+| **[qa-portfolio](https://github.com/portafoliofinancieroinfo-lgtm/qa-portfolio)** | QA: 52 casos de prueba y 28 bugs en tres APIs públicas, más prácticas de Selenium, Page Object Model y pytest. |
 | **[Map Coding](https://github.com/portafoliofinancieroinfo-lgtm/Map_Coding)** | Familia Maps: estudio local de documentación viva, cartografía Front-API-Back-SQL, inspector visual en vivo y auditoría de UI. |
 | **[Map Marketing](https://github.com/portafoliofinancieroinfo-lgtm/Map_Marketing)** | Familia Maps: estudio local de diseño, Brand Kits, Media Lab y publicación multi-canal. |
 | **[Map Chat](https://github.com/portafoliofinancieroinfo-lgtm/Map_Chat)** | Familia Maps: chat web local multi-CLI (Claude Code y Antigravity) con skills, tareas en vivo y MCP. |
