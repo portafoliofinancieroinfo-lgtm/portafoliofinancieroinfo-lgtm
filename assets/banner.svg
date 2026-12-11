@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Brian David Calero Torres — Contador Público · QA Tester · Colombia">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Brian David Calero Torres — QA Tester · Desarrollo con IA · Colombia">
 <defs>
 <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f0a1f"/><stop offset=".45" stop-color="#2b0d4f"/><stop offset=".78" stop-color="#7c1466"/><stop offset="1" stop-color="#ff3d8b"/></linearGradient>
 <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff07a"/><stop offset=".45" stop-color="#ffb347"/><stop offset="1" stop-color="#ff3d8b"/></linearGradient>
@@ -18,5 +18,5 @@
 <path d="M0 206h1200" stroke="#ff86b5" stroke-width="2"/>
 <text x="56" y="112" font-family="Impact,'Arial Black',sans-serif" font-size="58" fill="#fff" stroke="#3a1260" stroke-width="1" letter-spacing="1">Brian David</text>
 <text x="56" y="172" font-family="Impact,'Arial Black',sans-serif" font-size="58" fill="#fff" letter-spacing="1">Calero Torres</text>
-<text x="58" y="236" font-family="'Segoe UI',Arial,sans-serif" font-size="22" font-weight="700" fill="#fff7fb">Contador Público · QA Tester · Colombia</text>
+<text x="58" y="236" font-family="'Segoe UI',Arial,sans-serif" font-size="22" font-weight="700" fill="#fff7fb">QA Tester · Desarrollo con IA · Colombia</text>
 </svg>

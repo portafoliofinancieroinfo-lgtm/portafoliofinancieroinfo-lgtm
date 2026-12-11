@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Brian David Calero Torres — Contador Público · QA Tester · Colombia"/>
+<img src="assets/banner.svg" width="100%" alt="Brian David Calero Torres — QA Tester · Desarrollo con IA · Colombia"/>
 
 <a href="https://github.com/portafoliofinancieroinfo-lgtm">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FF3D8B&center=true&vCenter=true&width=640&lines=Valido+sistemas+financieros+con+criterio+contable;No+me+quedo+en+el+error%3A+busco+el+riesgo+detr%C3%A1s;52+casos+de+prueba+%C2%B7+28+bugs+documentados;Evit%C3%A9+un+sobrepago+de+~%24300+millones" alt="Valido sistemas financieros con criterio contable"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FF3D8B&center=true&vCenter=true&width=640&lines=QA+Tester+y+desarrollador+con+IA;Pruebas+de+API+con+Python+y+pytest;52+casos+de+prueba+%C2%B7+28+bugs+documentados;Software+local+con+Go%2C+React+y+agentes+de+IA" alt="QA Tester y desarrollador con IA"/>
 </a>
 
 <br/>
@@ -18,54 +18,38 @@
 
 ## 👋 Sobre mí
 
-Soy **Contador Público** con más de 3 años de experiencia en contabilidad, auditoría
-y control financiero, y **QA Tester** formado en TripleTen. Valido sistemas y
-procesos financieros con criterio contable: no me quedo en encontrar el error,
-busco el riesgo contable que hay detrás.
-
-## 🏆 Resultados que respaldan mi trabajo
+Soy **QA Tester** y construyo software con ayuda de agentes de IA. No me quedo en
+encontrar el error: busco el riesgo que hay detrás. Pruebo APIs y aplicaciones web,
+automatizo con Python y construyo herramientas propias.
 
 <table>
   <tr>
-    <td align="center" width="25%">
-      <h3>~$300M</h3>
-      <sub>Sobrepago evitado al detectar una base de ReteICA mal liquidada</sub>
+    <td align="center" width="33%">
+      <h3>52</h3>
+      <sub>Casos de prueba diseñados contra tres APIs públicas</sub>
     </td>
-    <td align="center" width="25%">
-      <h3>3.000+</h3>
-      <sub>Documentos para reconstruir un año contable completo en un mes, cumpliendo exógena y renta</sub>
+    <td align="center" width="33%">
+      <h3>28</h3>
+      <sub>Bugs documentados con evidencia y severidad</sub>
     </td>
-    <td align="center" width="25%">
-      <h3>52 · 28</h3>
-      <sub>Casos de prueba diseñados y bugs documentados contra tres APIs públicas</sub>
-    </td>
-    <td align="center" width="25%">
-      <h3>8+</h3>
-      <sub>Procedimientos contables documentados bajo ISO 9001</sub>
+    <td align="center" width="33%">
+      <h3>6</h3>
+      <sub>Proyectos propios con código, pruebas y documentación</sub>
     </td>
   </tr>
 </table>
 
-También diseñé desde cero el esquema de auditoría interna de una empresa por ciclo contable.
-
 ## 🗂️ Proyectos
 
-### 📄 Contabilidad y QA
-
 | Proyecto | De qué se trata |
 |---|---|
-| **[assert-balance](https://github.com/portafoliofinancieroinfo-lgtm/assert-balance)** | `assert débitos == créditos`: contabilidad y QA en un solo repo. Servicios contables con casos reales, 52 casos de prueba y 28 bugs en tres APIs públicas, y prácticas de Selenium, POM y pytest. |
-
-### 💻 Proyectos creados con código
-
-| Proyecto | De qué se trata |
-|---|---|
-| **Sanjo** | Software contable en la nube: web, app contable, integración con Siigo Nube y lanzador local. Go + React. *(repositorio privado)* |
+| **[assert-balance](https://github.com/portafoliofinancieroinfo-lgtm/assert-balance)** | QA: 52 casos de prueba y 28 bugs en tres APIs públicas, más prácticas de Selenium, Page Object Model y pytest. |
+| **[Sanjo](https://sanjo.pro)** | SaaS en la nube con web y app propias, integraciones con terceros y front compartido. Go + React. Está en línea en [sanjo.pro](https://sanjo.pro); el código es privado. |
 | **[Map Coding](https://github.com/portafoliofinancieroinfo-lgtm/Map_Coding)** | Familia Maps: estudio local de documentación viva, cartografía Front-API-Back-SQL, inspector visual en vivo y auditoría de UI. |
 | **[Map Marketing](https://github.com/portafoliofinancieroinfo-lgtm/Map_Marketing)** | Familia Maps: estudio local de diseño, Brand Kits, Media Lab y publicación multi-canal. |
 | **[Map Chat](https://github.com/portafoliofinancieroinfo-lgtm/Map_Chat)** | Familia Maps: chat web local multi-CLI (Claude Code y Antigravity) con skills, tareas en vivo y MCP. |
-| **[Work Finder](https://github.com/portafoliofinancieroinfo-lgtm/work-finder)** | CRM local de postulaciones de empleo en Python y SQLite operado con Claude Code: puntaje por criterios, borradores, seguimientos y autorización registrada. |
-| **[IA Skills](https://github.com/portafoliofinancieroinfo-lgtm/ia-skills)** | Colección portable de skills y reglas para agentes de IA (Antigravity / Gemini, Claude Code, Codex y Cursor): prototipos comentables y enrutamiento multi-modelo. |
+| **[Work Finder](https://github.com/portafoliofinancieroinfo-lgtm/work-finder)** | CRM local en Python y SQLite operado con Claude Code: puntaje por criterios, borradores, seguimientos y autorización registrada. |
+| **[IA Skills](https://github.com/portafoliofinancieroinfo-lgtm/ia-skills)** | Colección portable de skills y reglas para agentes de IA (Antigravity / Gemini, Claude Code, Codex y Cursor). |
 
 ## 🛠️ Herramientas
 
@@ -95,26 +79,16 @@ También diseñé desde cero el esquema de auditoría interna de una empresa por
 <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square" alt="Cursor"/>
 <img src="https://img.shields.io/badge/Skills%20%C2%B7%20reglas%20%C2%B7%20hooks-555555?style=flat-square" alt="Skills, reglas y hooks"/>
 
-**Contabilidad**
-<br/>
-<img src="https://img.shields.io/badge/SAP-0FAAFF?style=flat-square&logo=sap&logoColor=white" alt="SAP"/>
-<img src="https://img.shields.io/badge/Siigo-00A3E0?style=flat-square" alt="Siigo"/>
-<img src="https://img.shields.io/badge/World%20Office-1E4E79?style=flat-square" alt="World Office"/>
-<img src="https://img.shields.io/badge/Excel%20avanzado-217346?style=flat-square" alt="Excel avanzado"/>
-
 ## 🎓 Formación
 
 | | |
 |---|---|
-| 🎓 **Contador Público** | Fundación de Educación Superior San José · 2022 |
-| 🧪 **Aseguramiento de Calidad de Software (QA)** | TripleTen · 2025 – 2026 |
-| 📜 **Diplomado en Revisoría Fiscal basada en NIA** | 2024 |
-| 📜 **Diplomado en Sistemas Integrados de Gestión** | 2026 |
+| 🧪 **Aseguramiento de Calidad de Software (QA)** | 2025 – 2026 |
 | 🌎 **Inglés** | B1 |
 
 ## 📬 Contacto
 
-¿Necesitas poner al día una contabilidad o probar un sistema financiero antes de salir a producción? Hablemos.
+¿Necesitas probar un sistema antes de salir a producción o construir una herramienta a medida? Hablemos.
 
 <div align="center">
 
